@@ -6,6 +6,7 @@
 | ------- |
 | [1253-reconstruct-a-2-row-binary-matrix](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1253-reconstruct-a-2-row-binary-matrix) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [1975-maximum-matrix-sum](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1975-maximum-matrix-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -13,10 +14,12 @@
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1927-sum-game](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1927-sum-game) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [1975-maximum-matrix-sum](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1975-maximum-matrix-sum) |
 ## Matrix
 |  |
 | ------- |
 | [1253-reconstruct-a-2-row-binary-matrix](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1253-reconstruct-a-2-row-binary-matrix) |
+| [1975-maximum-matrix-sum](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1975-maximum-matrix-sum) |
 ## Math
 |  |
 | ------- |
