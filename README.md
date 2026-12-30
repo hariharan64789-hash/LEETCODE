@@ -8,6 +8,7 @@
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1975-maximum-matrix-sum](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1975-maximum-matrix-sum) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/hariharan64789-hash/LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2171-removing-minimum-number-of-magic-beans](https://github.com/hariharan64789-hash/LEETCODE/tree/master/2171-removing-minimum-number-of-magic-beans) |
 ## Greedy
 |  |
 | ------- |
@@ -17,6 +18,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1975-maximum-matrix-sum](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1975-maximum-matrix-sum) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/hariharan64789-hash/LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2171-removing-minimum-number-of-magic-beans](https://github.com/hariharan64789-hash/LEETCODE/tree/master/2171-removing-minimum-number-of-magic-beans) |
 ## Matrix
 |  |
 | ------- |
@@ -47,4 +49,16 @@
 |  |
 | ------- |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/hariharan64789-hash/LEETCODE/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+## Sorting
+|  |
+| ------- |
+| [2171-removing-minimum-number-of-magic-beans](https://github.com/hariharan64789-hash/LEETCODE/tree/master/2171-removing-minimum-number-of-magic-beans) |
+## Enumeration
+|  |
+| ------- |
+| [2171-removing-minimum-number-of-magic-beans](https://github.com/hariharan64789-hash/LEETCODE/tree/master/2171-removing-minimum-number-of-magic-beans) |
+## Prefix Sum
+|  |
+| ------- |
+| [2171-removing-minimum-number-of-magic-beans](https://github.com/hariharan64789-hash/LEETCODE/tree/master/2171-removing-minimum-number-of-magic-beans) |
 <!---LeetCode Topics End-->
